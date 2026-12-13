@@ -866,6 +866,52 @@ svg { flex: none; }
             </div>
           </article>
 
+          <!-- Kasho -->
+          <article class="project">
+            <div class="thumb" dir="ltr" data-host style="--tint: linear-gradient(145deg, #3d2620 0%, #170f0c 100%)">
+              <div class="thumb-zoom">
+                <div class="thumb-art ty-art" aria-hidden="true"><span class="ty-word">كاشو</span><span class="ty-sub">restaurant POS · QR ordering</span></div>
+                <img class="thumb-img" src="images/kasho.jpg" alt="Kasho owner dashboard screenshot" loading="lazy" onerror="this.remove()">
+              </div>
+              <span class="thumb-metric" data-i18n="live_try"><b>Live</b> · try it</span>
+            </div>
+            <div>
+              <div class="project-row"><h4 class="project-title" id="p-kasho">Kasho</h4><span class="project-year" data-i18n="sub_kasho">Restaurant POS</span></div>
+              <p class="project-desc" data-i18n="kasho_desc">A restaurant POS for Syria, rented monthly: a Flutter cashier app with a floor plan and kitchen tickets, stock that is deducted by recipe, payroll, and an owner dashboard. Guests order from a table QR code or a link and pay with Teryaq Bank.</p>
+              <div class="project-row project-foot">
+                <ul class="tags"><li>Django</li><li>REST API</li><li>Flutter</li><li>Docker</li></ul>
+                <div class="project-links">
+                  <a class="project-link" href="https://kasho.kasemalkhalaf.org/dashboard/login" target="_blank" rel="noopener" aria-describedby="p-kasho"><span data-i18n="link_dashboard">Owner dashboard</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://kasho.kasemalkhalaf.org/pos/" target="_blank" rel="noopener" aria-describedby="p-kasho"><span data-i18n="link_pos">Cashier app</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://kasho.kasemalkhalaf.org/m/yasmine" target="_blank" rel="noopener" aria-describedby="p-kasho"><span data-i18n="link_menu">Guest menu</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://github.com/KasemMAlkhalaf/kasho" target="_blank" rel="noopener" aria-describedby="p-kasho"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gym Pro -->
+          <article class="project">
+            <div class="thumb" dir="ltr" data-host style="--tint: linear-gradient(145deg, #3d2a14 0%, #17110a 100%)">
+              <div class="thumb-zoom">
+                <div class="thumb-art ty-art" aria-hidden="true"><span class="ty-word">جيم برو</span><span class="ty-sub">members · subscriptions</span></div>
+                <img class="thumb-img" src="images/gym.jpg" alt="Gym Pro dashboard screenshot" loading="lazy" onerror="this.remove()">
+              </div>
+              <span class="thumb-metric" data-i18n="live_try"><b>Live</b> · try it</span>
+            </div>
+            <div>
+              <div class="project-row"><h4 class="project-title" id="p-gym">Gym Pro</h4><span class="project-year" data-i18n="sub_gym">Gym management</span></div>
+              <p class="project-desc" data-i18n="gym_desc">A gym management system in Arabic: members, plans and subscriptions with partial payments, check-in and check-out, trainers and a weekly class schedule, plus a dashboard of revenue and subscriptions about to end.</p>
+              <div class="project-row project-foot">
+                <ul class="tags"><li>Python</li><li>Django</li><li>Bootstrap</li><li>Docker</li></ul>
+                <div class="project-links">
+                  <a class="project-link" href="https://gym.kasemalkhalaf.org" target="_blank" rel="noopener" aria-describedby="p-gym"><span data-i18n="link_open">Open app</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://github.com/KasemMAlkhalaf/gym-management" target="_blank" rel="noopener" aria-describedby="p-gym"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
           <!-- Product Review Classification -->
           <article class="project">
             <div class="thumb" dir="ltr" data-host style="--tint: linear-gradient(145deg, #39361f 0%, #171610 100%)">
@@ -1241,6 +1287,10 @@ const I18N = {
     more_title: 'مشاريع أخرى', btn_github: 'عرض الكل على GitHub',
     maps_desc: 'تطبيق خرائط وتاكسي ونقل عام: يطلب الركاب الرحلات ويقبلها السائقون، وتتحرك الحافلات مباشرة على الخريطة. تعرض لوحة إدارة عربية الرحلات والسائقين المتصلين وخريطة حيّة.',
     sub_market: 'متجر إلكتروني',
+    sub_kasho: 'نقاط بيع للمطاعم', sub_gym: 'إدارة النوادي',
+    kasho_desc: 'نظام نقاط بيع للمطاعم في سوريا باشتراك شهري: تطبيق كاشير بـFlutter مع مخطط الصالة وتذاكر المطبخ، ومخزون يُخصم حسب الوصفات، ورواتب، ولوحة لصاحب المطعم. يطلب الزبائن من رمز QR على الطاولة أو من رابط، ويدفعون عبر ترياق بنك.',
+    gym_desc: 'نظام عربي لإدارة النوادي الرياضية: الأعضاء والباقات والاشتراكات مع الدفعات الجزئية، وتسجيل الدخول والخروج، والمدربون وجدول الحصص الأسبوعي، مع لوحة تحكم للإيرادات والاشتراكات التي توشك على الانتهاء.',
+    link_dashboard: 'لوحة صاحب المطعم', link_pos: 'تطبيق الكاشير', link_menu: 'منيو الزبائن',
     market_desc: 'متجر متعدد البائعين بالعربية أولاً: بحث يدعم العربية، وسلة واحدة تجمع عدة متاجر، ودفع يُقسَّم إلى طلب لكل متجر، مع لوحات للبائعين والإدارة.',
     rev_title: 'تصنيف مراجعات المنتجات',
     rev_desc: 'يحلّل مراجعات العملاء لمنتجات محددة، ويحدد المشاعر في كل مراجعة ويحوّلها إلى تقييم من 1 إلى 5.',
@@ -1327,6 +1377,10 @@ const I18N = {
     more_title: 'Другие проекты', btn_github: 'Все проекты на GitHub',
     maps_desc: 'Приложение для карт, такси и общественного транспорта: пассажиры заказывают поездки, водители их принимают, автобусы движутся по карте в реальном времени. Админ-панель на арабском показывает поездки, водителей онлайн и живую карту.',
     sub_market: 'Маркетплейс',
+    sub_kasho: 'POS для ресторанов', sub_gym: 'Управление спортзалом',
+    kasho_desc: 'POS-система для ресторанов Сирии по подписке: кассовое приложение на Flutter со схемой зала и кухонными чеками, склад со списанием по рецептам, зарплаты и панель владельца. Гости заказывают по QR-коду на столе или по ссылке и платят через Teryaq Bank.',
+    gym_desc: 'Система управления спортзалом на арабском: участники, тарифы и абонементы с частичной оплатой, отметка входа и выхода, тренеры и недельное расписание занятий, а также панель с выручкой и заканчивающимися абонементами.',
+    link_dashboard: 'Панель владельца', link_pos: 'Кассовое приложение', link_menu: 'Меню для гостей',
     market_desc: 'Маркетплейс с несколькими продавцами, ориентированный на арабский язык: поиск с поддержкой арабского, одна корзина для разных магазинов, разделение заказа по магазинам, кабинеты продавца и администратора.',
     rev_title: 'Классификация отзывов о товарах',
     rev_desc: 'Анализирует отзывы покупателей о конкретных товарах, определяет тональность каждого и сопоставляет его с оценкой от 1 до 5.',
