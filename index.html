@@ -42,7 +42,8 @@ html[lang="ru"] {
 html[lang="ar"] body * { letter-spacing: 0 !important; }
 html[lang="ar"] :is(.h2, .statement, .cta-title, .case-title, .project-title, .menu-link, .skill-head h3, .exp-role h4) { line-height: 1.4; font-weight: 700; }
 html[lang="ar"] .eyebrow, html[lang="ar"] .status { font-family: var(--font-body); }
-html[lang="ru"] :is(.h2, .cta-title) { overflow-wrap: anywhere; hyphens: auto; }
+html:is([lang="ru"], [lang="de"]) :is(.h2, .cta-title) { overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 479px) { html[lang="de"] .project-row { flex-wrap: wrap; } html[lang="de"] :is(.case-title, .project-title) { min-width: 0; overflow-wrap: break-word; hyphens: auto; } }
 
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -529,6 +530,7 @@ svg { flex: none; }
         <button type="button" data-lang="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
         <button type="button" data-lang="ar" lang="ar" aria-pressed="false" aria-label="العربية">ع</button>
         <button type="button" data-lang="ru" lang="ru" aria-pressed="false" aria-label="Русский">RU</button>
+        <button type="button" data-lang="de" lang="de" aria-pressed="false" aria-label="Deutsch">DE</button>
       </div>
       <a class="btn btn-primary btn-sm header-cta" href="#" data-cv download><span data-i18n="btn_cv">Download CV</span><span class="btn-ico" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></span></a>
       <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-label">Menu</span><span class="burger" aria-hidden="true"><i></i><i></i></span></button>
@@ -866,6 +868,29 @@ svg { flex: none; }
             </div>
           </article>
 
+          <!-- Teryaq Jobs -->
+          <article class="project">
+            <div class="thumb" dir="ltr" data-host style="--tint: linear-gradient(145deg, #2b2240 0%, #120f1a 100%)">
+              <div class="thumb-zoom">
+                <div class="thumb-art ty-art" aria-hidden="true"><span class="ty-word">ترياق جوب</span><span class="ty-sub">jobs · trades · freelance</span></div>
+                <img class="thumb-img" src="images/teryaq-jobs.jpg" alt="Teryaq Jobs company dashboard screenshot" loading="lazy" onerror="this.remove()">
+              </div>
+              <span class="thumb-metric" data-i18n="live_try"><b>Live</b> · try it</span>
+            </div>
+            <div>
+              <div class="project-row"><h4 class="project-title" id="p-jobs">Teryaq Jobs</h4><span class="project-year" data-i18n="sub_jobs">Jobs platform</span></div>
+              <p class="project-desc" data-i18n="jobs_desc">Jobs, tradespeople and freelance work in one Arabic app. Companies post jobs and move applicants from review to hiring, people find a plumber or electrician nearby on a map, and freelance clients pay each milestone into escrow through Teryaq Bank. Companies and staff each have a web dashboard.</p>
+              <div class="project-row project-foot">
+                <ul class="tags"><li>Django</li><li>REST API</li><li>Flutter</li><li>Docker</li></ul>
+                <div class="project-links">
+                  <a class="project-link" href="https://jobs.kasemalkhalaf.org" target="_blank" rel="noopener" aria-describedby="p-jobs"><span data-i18n="link_open">Open app</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://jobs.kasemalkhalaf.org/dash/login" target="_blank" rel="noopener" aria-describedby="p-jobs"><span data-i18n="link_company_dash">Company dashboard</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://github.com/KasemMAlkhalaf/teryaq-jobs" target="_blank" rel="noopener" aria-describedby="p-jobs"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
           <!-- Kasho -->
           <article class="project">
             <div class="thumb" dir="ltr" data-host style="--tint: linear-gradient(145deg, #3d2620 0%, #170f0c 100%)">
@@ -895,15 +920,15 @@ svg { flex: none; }
             <div class="thumb" dir="ltr" data-host style="--tint: linear-gradient(145deg, #3d2a14 0%, #17110a 100%)">
               <div class="thumb-zoom">
                 <div class="thumb-art ty-art" aria-hidden="true"><span class="ty-word">جيم برو</span><span class="ty-sub">members · subscriptions</span></div>
-                <img class="thumb-img" src="images/gym.jpg" alt="Gym Pro dashboard screenshot" loading="lazy" onerror="this.remove()">
+                <img class="thumb-img" src="images/gym.jpg?v=2" alt="Gym Pro dashboard and member app screenshots" loading="lazy" onerror="this.remove()">
               </div>
               <span class="thumb-metric" data-i18n="live_try"><b>Live</b> · try it</span>
             </div>
             <div>
               <div class="project-row"><h4 class="project-title" id="p-gym">Gym Pro</h4><span class="project-year" data-i18n="sub_gym">Gym management</span></div>
-              <p class="project-desc" data-i18n="gym_desc">A gym management system in Arabic: members, plans and subscriptions with partial payments, check-in and check-out, trainers and a weekly class schedule, plus a dashboard of revenue and subscriptions about to end.</p>
+              <p class="project-desc" data-i18n="gym_desc">A gym management system in Arabic with a Flutter app for the members: a QR code that opens the door, the hours they trained each week, plans and exercise courses, and automatic renewal through Teryaq Bank. The gym runs members, payments, trainers and classes from a web dashboard.</p>
               <div class="project-row project-foot">
-                <ul class="tags"><li>Python</li><li>Django</li><li>Bootstrap</li><li>Docker</li></ul>
+                <ul class="tags"><li>Django</li><li>REST API</li><li>Flutter</li><li>Docker</li></ul>
                 <div class="project-links">
                   <a class="project-link" href="https://gym.kasemalkhalaf.org" target="_blank" rel="noopener" aria-describedby="p-gym"><span data-i18n="link_open">Open app</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
                   <a class="project-link" href="https://github.com/KasemMAlkhalaf/gym-management" target="_blank" rel="noopener" aria-describedby="p-gym"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
@@ -1237,7 +1262,7 @@ svg { flex: none; }
 /*
   CV FILES: put your PDFs at these paths (next to this file). Arabic visitors get the English CV.
 */
-const CV = { en: 'cv/Kasem-Alkhalaf-CV-Backend-EN.pdf', ru: 'cv/Kasem-Alkhalaf-CV-Backend-RU.pdf', ar: 'cv/Kasem-Alkhalaf-CV-Backend-EN.pdf' };
+const CV = { en: 'cv/Kasem-Alkhalaf-CV-Backend-EN.pdf', ru: 'cv/Kasem-Alkhalaf-CV-Backend-RU.pdf', ar: 'cv/Kasem-Alkhalaf-CV-Backend-EN.pdf', de: 'cv/Kasem-Alkhalaf-CV-Backend-DE.pdf' };
 
 /* Strings used only by the script; page text comes from the HTML in English */
 const EN = {
@@ -1287,9 +1312,11 @@ const I18N = {
     more_title: 'مشاريع أخرى', btn_github: 'عرض الكل على GitHub',
     maps_desc: 'تطبيق خرائط وتاكسي ونقل عام: يطلب الركاب الرحلات ويقبلها السائقون، وتتحرك الحافلات مباشرة على الخريطة. تعرض لوحة إدارة عربية الرحلات والسائقين المتصلين وخريطة حيّة.',
     sub_market: 'متجر إلكتروني',
+    sub_jobs: 'منصة توظيف', link_company_dash: 'لوحة الشركات',
+    jobs_desc: 'وظائف وحرفيون وعمل حر في تطبيق عربي واحد. تنشر الشركات الوظائف وتتابع المتقدمين من المراجعة حتى التوظيف، ويجد الناس سبّاكاً أو كهربائياً قريباً على الخريطة، ويدفع أصحاب المشاريع كل مرحلة إلى حساب ضمان عبر ترياق بنك. للشركات ولفريق المنصة لوحتا تحكم على الويب.',
     sub_kasho: 'نقاط بيع للمطاعم', sub_gym: 'إدارة النوادي',
     kasho_desc: 'نظام نقاط بيع للمطاعم في سوريا باشتراك شهري: تطبيق كاشير بـFlutter مع مخطط الصالة وتذاكر المطبخ، ومخزون يُخصم حسب الوصفات، ورواتب، ولوحة لصاحب المطعم. يطلب الزبائن من رمز QR على الطاولة أو من رابط، ويدفعون عبر ترياق بنك.',
-    gym_desc: 'نظام عربي لإدارة النوادي الرياضية: الأعضاء والباقات والاشتراكات مع الدفعات الجزئية، وتسجيل الدخول والخروج، والمدربون وجدول الحصص الأسبوعي، مع لوحة تحكم للإيرادات والاشتراكات التي توشك على الانتهاء.',
+    gym_desc: 'نظام عربي لإدارة النوادي الرياضية مع تطبيق Flutter للأعضاء: رمز QR يفتح الباب، وساعات التمرين في كل أسبوع، والباقات وكورسات التمارين، وتجديد تلقائي عبر ترياق بنك. ويدير النادي الأعضاء والدفعات والمدربين والحصص من لوحة تحكم على الويب.',
     link_dashboard: 'لوحة صاحب المطعم', link_pos: 'تطبيق الكاشير', link_menu: 'منيو الزبائن',
     market_desc: 'متجر متعدد البائعين بالعربية أولاً: بحث يدعم العربية، وسلة واحدة تجمع عدة متاجر، ودفع يُقسَّم إلى طلب لكل متجر، مع لوحات للبائعين والإدارة.',
     rev_title: 'تصنيف مراجعات المنتجات',
@@ -1338,6 +1365,94 @@ const I18N = {
     st_endpoints: 'نقطة REST API في أنظمة تعمل حالياً',
     xp_free_years: '01/2023 – الآن'
   },
+  de: {
+    title: 'Kasem Alkhalaf · Backend Engineer (Python, Django)',
+    desc: 'Kasem Alkhalaf ist Backend Engineer, entwickelt REST-APIs mit Python, Django, Django REST Framework und FastAPI und integriert ML- und NLP-Modelle in produktive Dienste.',
+    menu: 'Menü', close: 'Schließen', copied: 'Kopiert',
+    copied_live: 'E-Mail-Adresse kopiert: ', copy_blocked: 'Kopieren ist hier nicht möglich. Die Adresse lautet ',
+    skip: 'Zum Inhalt springen',
+    logo_label: 'Kasem Alkhalaf, zum Seitenanfang',
+    lang_label: 'Sprache',
+    nav_projects: 'Projekte', nav_expertise: 'Kenntnisse', nav_experience: 'Erfahrung', nav_education: 'Ausbildung', nav_contact: 'Kontakt',
+    btn_cv: 'Lebenslauf (PDF)',
+    work_mode_val: 'Remote · weltweit',
+    hero_hello: 'Hallo, ich bin Backend Engineer',
+    status: 'Offen für Stellen als Backend Engineer',
+    hero_name_sr: 'Kasem Alkhalaf, Backend Engineer',
+    hero_desc: 'Ich entwickle Backends und REST-APIs mit Python, Django, Django REST Framework und FastAPI, entwerfe Datenmodelle und Zahlungsabläufe und bringe alles mit Docker auf Linux-Server. Mit über 3 Jahren Backend-Entwicklung und 4 Jahren Machine Learning kann ich auch ML- und NLP-Modelle in Produktion bringen.',
+    btn_projects: 'Projekte ansehen',
+    scroll: 'Scrollen',
+    dt_email: 'E-Mail', dt_focus: 'Schwerpunkt', dt_mode: 'Arbeitsweise',
+    feat_eyebrow: 'Ausgewählte Projekte',
+    feat_title: 'Backends, die ich entworfen und live gebracht habe',
+    feat_lead: 'Drei Projekte, die zeigen, wie ich arbeite: REST-APIs in Produktion, Datenmodelle und Deployment, auch mit KI-Diensten hinter einer API. Zu jedem Projekt beschreibe ich die Architektur und meine Rolle.',
+    lbl_role: 'Meine Rolle', lbl_arch: 'Architektur', lbl_stack: 'Technologien',
+    rag_title: 'Dokumentenanalyse und RAG',
+    rag_sum: 'Beantwortet Fragen zu technischen Dokumenten mit Retrieval-Augmented Generation: Die semantische Suche findet die passenden Textstellen, und ein LLM formuliert daraus eine Antwort mit Quellenangaben. Alles ist über eine Such-API verfügbar.',
+    rag_role: 'Die gesamte Pipeline mit LangChain und LlamaIndex entworfen und umgesetzt: Dokumentenverarbeitung, Indexierung und Such-API.',
+    rag_f1: 'Dokumente', rag_f2: 'Parsing und Chunking', rag_f3: 'Embeddings', rag_f4: 'Vektorindex', rag_f5: 'Top-k-Suche', rag_f6: 'LLM-Antwort mit Quellen',
+    stt_title: 'Spracherkennung für arabische Dialekte',
+    stt_sum: 'Wandelt gesprochene Sprache aus Videodateien in arabischen Text um, mit Schwerpunkt auf gesprochenen Dialekten statt nur auf Hocharabisch. Das neuronale Netz wurde mit Aufnahmen vieler Sprecher aus verschiedenen Dialekten trainiert.',
+    stt_role: 'Sprachdaten aus mehreren Dialekten aufbereitet, das neuronale ASR-Modell mit TensorFlow und Keras trainiert und die Pipeline vom Video zum Text gebaut.',
+    stt_f1: 'Videodatei', stt_f2: 'Audio-Extraktion', stt_f3: 'Vorverarbeitung', stt_f4: 'Neuronales ASR-Modell', stt_f5: 'Arabischer Text',
+    bank_sum: 'Eine digitale Geldbörse und ein Zahlungsdienst mit doppelter Buchführung, Überweisungen, Händlerzahlungen per QR-Code und signierten Webhooks. Teryaq Market und die Teryaq-Taxi-App rechnen darüber ab, und Mitarbeiter prüfen KYC- und AML-Warnungen in einem Dashboard.',
+    bank_role: 'Backend, Buchungssystem und eine Zahlungs-API mit 92 REST-Endpunkten entworfen und entwickelt, dazu die Flutter-App, das Mitarbeiter-Dashboard und das Deployment.',
+    bank_f1: 'Flutter-App · Mitarbeiter-Dashboard', bank_f3: 'Doppelte Buchführung · Redis', bank_f4: 'Signierte Webhooks', bank_f5: 'Market und Taxi',
+    live_try: '<b>Live</b> · ausprobieren',
+    link_demo: 'Live-Demo', link_code: 'Quellcode', link_open: 'App öffnen', link_staff: 'Mitarbeiter-Dashboard',
+    link_admin_panel: 'Admin-Bereich', link_seller: 'Händler-Dashboard', link_admin: 'Admin', link_platform: 'Plattform besuchen',
+    more_title: 'Weitere Projekte', btn_github: 'Alle auf GitHub ansehen',
+    maps_desc: 'Eine App für Karten, Taxi und Nahverkehr: Fahrgäste bestellen Fahrten, Fahrer nehmen sie an, und Busse bewegen sich live auf der Karte. Ein arabischer Admin-Bereich zeigt Fahrten, aktive Fahrer und eine Live-Karte.',
+    sub_market: 'Marktplatz',
+    market_desc: 'Ein Marktplatz mit vielen Händlern, zuerst für Arabisch gebaut: Suche, die Arabisch versteht, ein Warenkorb für mehrere Shops, eine eigene Bestellung pro Shop beim Checkout sowie Dashboards für Händler und Admins.',
+    sub_jobs: 'Jobplattform', link_company_dash: 'Firmen-Dashboard',
+    jobs_desc: 'Stellen, Handwerker und Freelance-Aufträge in einer arabischen App. Firmen schreiben Stellen aus und begleiten Bewerber von der Prüfung bis zur Einstellung, Nutzer finden Klempner oder Elektriker in der Nähe auf der Karte, und Auftraggeber zahlen jeden Meilenstein über Teryaq Bank auf ein Treuhandkonto. Firmen und Plattform-Team haben je ein Web-Dashboard.',
+    sub_kasho: 'Kassensystem', sub_gym: 'Fitnessstudio-Verwaltung',
+    kasho_desc: 'Ein Kassensystem für Restaurants in Syrien zur Monatsmiete: eine Flutter-Kassen-App mit Tischplan und Küchenbons, ein Lager, das nach Rezept abgebucht wird, Lohnabrechnung und ein Dashboard für Inhaber. Gäste bestellen per QR-Code am Tisch oder über einen Link und zahlen mit Teryaq Bank.',
+    link_dashboard: 'Inhaber-Dashboard', link_pos: 'Kassen-App', link_menu: 'Speisekarte',
+    gym_desc: 'Ein arabisches Verwaltungssystem für Fitnessstudios mit einer Flutter-App für Mitglieder: ein QR-Code, der die Tür öffnet, die Trainingsstunden jeder Woche, Tarife und Übungskurse sowie automatische Verlängerung über Teryaq Bank. Das Studio verwaltet Mitglieder, Zahlungen, Trainer und Kurse in einem Web-Dashboard.',
+    rev_title: 'Klassifikation von Produktbewertungen',
+    rev_desc: 'Analysiert Kundenbewertungen zu bestimmten Produkten, erkennt die Stimmung in jeder Bewertung und ordnet ihr eine Note von 1 bis 5 zu.',
+    pred_title: 'Prädiktive Analysen mit ML',
+    pred_desc: 'Machine-Learning-Workflows mit Datenaufbereitung, Feature Engineering, prädiktiver Modellierung und Modellbewertung, ergänzt um statistische Analysen von Datenmustern und Vorhersagequalität.',
+    sk_eyebrow: 'Technische Kenntnisse',
+    sk_statement: 'Ich entwickle <span class="kw">Backends und REST-APIs, die in Produktion laufen,</span> und <span class="kw">integriere ML- und NLP-Modelle.</span> Mit mobilen Apps und DevOps liefere ich das komplette Produkt.',
+    tier_core: 'Fokus', tier_support: 'Ergänzend',
+    sk_data: 'Datenbanken und DevOps', sk_aiml: 'KI, ML und Mobile',
+    sk_evidence: 'In der Praxis: Drei Laravel-Backends mit 257 REST-API-Endpunkten laufen in 17 Docker-Containern auf einem Linux-Server, mit Caddy und automatischem HTTPS für 11 Websites.',
+    sk_also: 'Programmiersprachen: <b>Python</b>, <b>PHP</b>, <b>SQL</b>, <b>Dart</b>, <b>JavaScript</b>, <b>C++</b>, <b>C#</b>, <b>Java</b> und <b>R</b>.',
+    xp_title: 'Wo ich gearbeitet habe',
+    xp_lead: 'Backend-Entwicklung seit 2023, daneben von 2022 bis 2025 Stellen als AI/ML Engineer.',
+    st_backend: 'Jahre im Backend', st_endpoints: 'REST-API-Endpunkte in laufenden Systemen', st_ai: 'Jahre in KI und ML',
+    xp_free_years: '01/2023 – heute',
+    xp_role_be: 'Backend-Entwickler', xp_freelance: 'Freiberuflich · Remote',
+    be_b1: 'Entwicklung und Pflege von Backends und REST-APIs für Kundenprojekte mit Django, Django REST Framework und FastAPI, abgesichert durch pytest-Tests.',
+    be_b2: 'Entwicklung von Flutter-Apps auf Basis dieser APIs sowie Hosting und Deployment der Webanwendungen auf Linux-Servern.',
+    xp_role_ml: 'AI/ML Engineer', xp_hudhud: 'Hudhud · Remote',
+    hud_b0: 'REST-APIs entwickelt, die ML- und NLP-Modelle in Produktion bereitstellen.',
+    hud_b1: 'Machine-Learning-Lösungen in Python entwickelt und verbessert, von der Datenverarbeitung bis zur Modellbewertung.',
+    hud_b2: 'Daten und technische Probleme analysiert, um zu entscheiden, wie Modelle aufgebaut und verbessert werden.',
+    sema_b1: 'Wartbare Softwarekomponenten gemeinsam mit AI Engineers, Data Scientists und Entwicklern entworfen und umgesetzt.',
+    sema_b4: 'Datenpipelines und Datenbankschemata aufgebaut, um Daten für KI-Anwendungen zu sammeln, zu bereinigen und zu speichern.',
+    sema_b2: 'Python und Machine Learning für die KI-Aufgaben des Teams eingesetzt.',
+    sema_b3: 'Beim Testen und Verbessern der Anwendungen mitgewirkt.',
+    edu_eyebrow: 'Ausbildung und Forschung',
+    edu_lead: 'Masterstudium am MAI, ein Bachelor in Informatik-Ingenieurwesen und laufende Weiterbildung in Machine Learning und KI.',
+    mai_years: '2025 – 2027', mai_title: 'Master in Grundlagen der Informatik und Informationstechnologien', mai_org: 'Staatliches Luftfahrtinstitut Moskau (MAI)', mai_desc: 'Laufend. Voraussichtlicher Abschluss: Juni 2027.', mai_tag: 'Master',
+    alep_title: 'Bachelor in Informatik-Ingenieurwesen', alep_org: 'Universität Aleppo', alep_desc: 'Abschlussnote: 81 %.', tag_degree: 'Abschluss',
+    c1_desc: 'Python für Datenverarbeitung und KI-Entwicklung.',
+    c2_desc: 'Professionelles Zertifikatsprogramm in Machine Learning und künstlicher Intelligenz.',
+    c3_desc: 'Grundlagen der künstlichen Intelligenz.',
+    tag_cert: 'Zertifikat',
+    lang_years: 'Sprachen', lang_title: 'Arabisch · Englisch · Russisch · Deutsch', lang_levels: 'Muttersprache · B2 · B1 · A1',
+    lang_desc: 'Arabisch ist meine Muttersprache, und ich arbeite täglich auf Englisch.',
+    ct_title: 'Sie suchen einen Backend Engineer? <em>Sprechen wir.</em>',
+    ct_lead: 'Ich bin offen für Vollzeitstellen als Backend Engineer. Schicken Sie mir die Details zur Stelle, und ich antworte innerhalb von 24 Stunden.',
+    ct_email_btn: 'E-Mail schreiben', copy: 'E-Mail kopieren',
+    ct_dt_open: 'Offen für', ct_dd_lang: 'Arabisch, Englisch, Russisch, Deutsch (A1)',
+    ft_brand: 'Backend Engineer mit Schwerpunkt auf REST-APIs mit Python, Django und FastAPI sowie ML- und NLP-Modellen in Produktion.',
+    ft_nav: 'Navigation', ft_home: 'Start', ft_profiles: 'Profile', ft_rights: 'Alle Rechte vorbehalten.', ft_top: 'Nach oben'
+  },
   ru: {
     title: 'Kasem Alkhalaf · Backend-инженер (Python, Django)',
     desc: 'Kasem Alkhalaf — backend-инженер: REST API на Python, Django, Django REST Framework и FastAPI, интеграция ML- и NLP-моделей в продакшн-сервисы.',
@@ -1377,9 +1492,11 @@ const I18N = {
     more_title: 'Другие проекты', btn_github: 'Все проекты на GitHub',
     maps_desc: 'Приложение для карт, такси и общественного транспорта: пассажиры заказывают поездки, водители их принимают, автобусы движутся по карте в реальном времени. Админ-панель на арабском показывает поездки, водителей онлайн и живую карту.',
     sub_market: 'Маркетплейс',
+    sub_jobs: 'Платформа вакансий', link_company_dash: 'Панель компании',
+    jobs_desc: 'Вакансии, мастера и фриланс в одном арабском приложении. Компании публикуют вакансии и ведут кандидатов от рассмотрения до найма, пользователи находят сантехника или электрика рядом на карте, а заказчики оплачивают каждый этап фриланса на эскроу через Teryaq Bank. У компаний и команды платформы есть веб-панели.',
     sub_kasho: 'POS для ресторанов', sub_gym: 'Управление спортзалом',
     kasho_desc: 'POS-система для ресторанов Сирии по подписке: кассовое приложение на Flutter со схемой зала и кухонными чеками, склад со списанием по рецептам, зарплаты и панель владельца. Гости заказывают по QR-коду на столе или по ссылке и платят через Teryaq Bank.',
-    gym_desc: 'Система управления спортзалом на арабском: участники, тарифы и абонементы с частичной оплатой, отметка входа и выхода, тренеры и недельное расписание занятий, а также панель с выручкой и заканчивающимися абонементами.',
+    gym_desc: 'Система управления спортзалом на арабском с Flutter-приложением для участников: QR-код, который открывает дверь, часы тренировок за неделю, тарифы и курсы упражнений, автоматическое продление через Teryaq Bank. Участников, платежи, тренеров и занятия зал ведёт в веб-панели.',
     link_dashboard: 'Панель владельца', link_pos: 'Кассовое приложение', link_menu: 'Меню для гостей',
     market_desc: 'Маркетплейс с несколькими продавцами, ориентированный на арабский язык: поиск с поддержкой арабского, одна корзина для разных магазинов, разделение заказа по магазинам, кабинеты продавца и администратора.',
     rev_title: 'Классификация отзывов о товарах',
