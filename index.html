@@ -694,19 +694,19 @@ svg { flex: none; }
           <div class="case-body">
             <p class="case-num"><b>01</b><i></i>Backend · Fintech</p>
             <h3 class="case-title" id="p-bank">Teryaq Bank</h3>
-            <p class="case-sum" data-i18n="bank_sum">A digital wallet and payments service with a double-entry ledger, transfers, QR merchant payments and signed webhooks. Teryaq Market and the Teryaq taxi app pay through it, and staff review KYC and AML alerts in a dashboard.</p>
+            <p class="case-sum" data-i18n="bank_sum">A digital wallet and payments service with a double-entry ledger, transfers, merchant payments by QR code or an NFC tap, and signed webhooks. Teryaq Market and the Teryaq taxi app pay through it, and staff review KYC and AML alerts in a dashboard.</p>
             <dl class="case-facts">
-              <div><dt data-i18n="lbl_role">My role</dt><dd data-i18n="bank_role">Designed and built the backend, the ledger and a payments API with 92 REST endpoints, plus the Flutter app, the staff dashboard and the deployment.</dd></div>
+              <div><dt data-i18n="lbl_role">My role</dt><dd data-i18n="bank_role">Designed and built the backend, the ledger and a payments API with 103 REST endpoints, plus the Flutter app, the staff dashboard and the deployment.</dd></div>
               <div><dt data-i18n="lbl_arch">Architecture</dt><dd>
                 <ol class="flow">
                   <li><span data-i18n="bank_f1">Flutter app · Staff dashboard</span></li>
-                  <li><span>Laravel REST API</span></li>
+                  <li><span>Django REST API</span></li>
                   <li><span data-i18n="bank_f3">Double-entry ledger · Redis</span></li>
                   <li><span data-i18n="bank_f4">Signed webhooks</span></li>
                   <li><span data-i18n="bank_f5">Market &amp; Taxi</span></li>
                 </ol>
               </dd></div>
-              <div><dt data-i18n="lbl_stack">Stack</dt><dd><ul class="tags"><li>PHP</li><li>Laravel</li><li>Redis</li><li>Docker</li><li>Flutter</li><li>Next.js</li></ul></dd></div>
+              <div><dt data-i18n="lbl_stack">Stack</dt><dd><ul class="tags"><li>Python</li><li>Django</li><li>Redis</li><li>Docker</li><li>Flutter</li><li>Next.js</li></ul></dd></div>
             </dl>
             <div class="project-links">
               <a class="project-link" href="https://bank.kasemalkhalaf.org" target="_blank" rel="noopener" aria-describedby="p-bank"><span data-i18n="link_open">Open app</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
@@ -1059,7 +1059,7 @@ svg { flex: none; }
           <ul class="chips">
             <li>PostgreSQL</li><li>Redis</li><li>SQL</li><li>Meilisearch</li><li>Docker</li><li>Docker Compose</li><li>Caddy &amp; HTTPS</li><li>Linux</li><li>Git</li>
           </ul>
-          <p class="evidence"><span data-i18n="sk_evidence">In practice: three Laravel backends with 257 REST API endpoints run as 17 Docker containers on one Linux server, with Caddy and automatic HTTPS for 11 sites.</span><br>
+          <p class="evidence"><span data-i18n="sk_evidence">In practice: three Django and Laravel backends with 257 REST API endpoints run as 17 Docker containers on one Linux server, with Caddy and automatic HTTPS for 11 sites.</span><br>
             <a href="https://teryaq.kasemalkhalaf.org" target="_blank" rel="noopener"><span data-i18n="link_platform">Visit platform</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
           </p>
         </article>
@@ -1303,8 +1303,8 @@ const I18N = {
     stt_sum: 'يحوّل الكلام في ملفات الفيديو إلى نص عربي، مع التركيز على اللهجات المحكية وليس الفصحى فقط. دُرّبت الشبكة العصبية على تسجيلات لمتحدثين كثيرين من لهجات مختلفة.',
     stt_role: 'جهّزت بيانات الكلام متعددة اللهجات، ودرّبت نموذج ASR العصبي باستخدام TensorFlow وKeras، وبنيت خط التحويل من الفيديو إلى النص.',
     stt_f1: 'ملف فيديو', stt_f2: 'استخراج الصوت', stt_f3: 'المعالجة المسبقة', stt_f4: 'نموذج ASR عصبي', stt_f5: 'نص عربي',
-    bank_sum: 'محفظة رقمية وخدمة مدفوعات بدفتر قيود مزدوج، وتحويلات، ومدفوعات للتجار عبر رمز QR، وWebhooks موقّعة. يدفع ترياق ماركت وتطبيق تاكسي ترياق من خلالها، ويراجع الموظفون تنبيهات KYC وAML من لوحة تحكم.',
-    bank_role: 'صمّمت وبنيت الـBackend ودفتر القيود وواجهة API للمدفوعات تضم 92 نقطة REST، إضافة إلى تطبيق Flutter ولوحة الموظفين والنشر على الخادم.',
+    bank_sum: 'محفظة رقمية وخدمة مدفوعات بدفتر قيود مزدوج، وتحويلات، ومدفوعات للتجار عبر رمز QR أو لمسة NFC، وWebhooks موقّعة. يدفع ترياق ماركت وتطبيق تاكسي ترياق من خلالها، ويراجع الموظفون تنبيهات KYC وAML من لوحة تحكم.',
+    bank_role: 'صمّمت وبنيت الـBackend ودفتر القيود وواجهة API للمدفوعات تضم 103 نقطة REST، إضافة إلى تطبيق Flutter ولوحة الموظفين والنشر على الخادم.',
     bank_f1: 'تطبيق Flutter · لوحة الموظفين', bank_f3: 'دفتر قيود مزدوج · Redis', bank_f4: 'Webhooks موقّعة', bank_f5: 'الماركت والتاكسي',
     live_try: '<b>مباشر</b> · جرّبه',
     link_demo: 'عرض حي', link_code: 'الكود المصدري', link_open: 'افتح التطبيق', link_staff: 'لوحة الموظفين',
@@ -1327,7 +1327,7 @@ const I18N = {
     sk_statement: 'أبني <span class="kw">أنظمة Backend وواجهات REST API تعمل في بيئة الإنتاج،</span> و<span class="kw">أدمج فيها نماذج تعلّم الآلة ومعالجة اللغة.</span> أما تطوير الموبايل وDevOps فهما وسيلتي لإطلاق المنتج كاملاً.',
     sk_ai: 'الذكاء الاصطناعي ومعالجة اللغة', sk_support: 'الموبايل وDevOps',
     tier_core: 'أساسي', tier_support: 'داعم',
-    sk_evidence: 'مثال عملي: ثلاثة أنظمة Backend بـ Laravel تضم 257 نقطة REST API، تعمل في 17 حاوية Docker على خادم Linux واحد، مع Caddy وHTTPS تلقائي لـ11 موقعاً.',
+    sk_evidence: 'مثال عملي: ثلاثة أنظمة Backend بـ Django وLaravel تضم 257 نقطة REST API، تعمل في 17 حاوية Docker على خادم Linux واحد، مع Caddy وHTTPS تلقائي لـ11 موقعاً.',
     sk_also: 'لغات البرمجة: <b>Python</b> و<b>PHP</b> و<b>SQL</b> و<b>Dart</b> و<b>JavaScript</b> و<b>C++</b> و<b>C#</b> و<b>Java</b> و<b>R</b>.',
     xp_title: 'أين عملت',
     xp_lead: 'أعمل في تطوير الـBackend منذ 2023، إلى جانب العمل مهندساً في الذكاء الاصطناعي وتعلّم الآلة من 2022 إلى 2025.',
@@ -1395,8 +1395,8 @@ const I18N = {
     stt_sum: 'Wandelt gesprochene Sprache aus Videodateien in arabischen Text um, mit Schwerpunkt auf gesprochenen Dialekten statt nur auf Hocharabisch. Das neuronale Netz wurde mit Aufnahmen vieler Sprecher aus verschiedenen Dialekten trainiert.',
     stt_role: 'Sprachdaten aus mehreren Dialekten aufbereitet, das neuronale ASR-Modell mit TensorFlow und Keras trainiert und die Pipeline vom Video zum Text gebaut.',
     stt_f1: 'Videodatei', stt_f2: 'Audio-Extraktion', stt_f3: 'Vorverarbeitung', stt_f4: 'Neuronales ASR-Modell', stt_f5: 'Arabischer Text',
-    bank_sum: 'Eine digitale Geldbörse und ein Zahlungsdienst mit doppelter Buchführung, Überweisungen, Händlerzahlungen per QR-Code und signierten Webhooks. Teryaq Market und die Teryaq-Taxi-App rechnen darüber ab, und Mitarbeiter prüfen KYC- und AML-Warnungen in einem Dashboard.',
-    bank_role: 'Backend, Buchungssystem und eine Zahlungs-API mit 92 REST-Endpunkten entworfen und entwickelt, dazu die Flutter-App, das Mitarbeiter-Dashboard und das Deployment.',
+    bank_sum: 'Eine digitale Geldbörse und ein Zahlungsdienst mit doppelter Buchführung, Überweisungen, Händlerzahlungen per QR-Code oder NFC-Antippen und signierten Webhooks. Teryaq Market und die Teryaq-Taxi-App rechnen darüber ab, und Mitarbeiter prüfen KYC- und AML-Warnungen in einem Dashboard.',
+    bank_role: 'Backend, Buchungssystem und eine Zahlungs-API mit 103 REST-Endpunkten entworfen und entwickelt, dazu die Flutter-App, das Mitarbeiter-Dashboard und das Deployment.',
     bank_f1: 'Flutter-App · Mitarbeiter-Dashboard', bank_f3: 'Doppelte Buchführung · Redis', bank_f4: 'Signierte Webhooks', bank_f5: 'Market und Taxi',
     live_try: '<b>Live</b> · ausprobieren',
     link_demo: 'Live-Demo', link_code: 'Quellcode', link_open: 'App öffnen', link_staff: 'Mitarbeiter-Dashboard',
@@ -1419,7 +1419,7 @@ const I18N = {
     sk_statement: 'Ich entwickle <span class="kw">Backends und REST-APIs, die in Produktion laufen,</span> und <span class="kw">integriere ML- und NLP-Modelle.</span> Mit mobilen Apps und DevOps liefere ich das komplette Produkt.',
     tier_core: 'Fokus', tier_support: 'Ergänzend',
     sk_data: 'Datenbanken und DevOps', sk_aiml: 'KI, ML und Mobile',
-    sk_evidence: 'In der Praxis: Drei Laravel-Backends mit 257 REST-API-Endpunkten laufen in 17 Docker-Containern auf einem Linux-Server, mit Caddy und automatischem HTTPS für 11 Websites.',
+    sk_evidence: 'In der Praxis: Drei Django- und Laravel-Backends mit 257 REST-API-Endpunkten laufen in 17 Docker-Containern auf einem Linux-Server, mit Caddy und automatischem HTTPS für 11 Websites.',
     sk_also: 'Programmiersprachen: <b>Python</b>, <b>PHP</b>, <b>SQL</b>, <b>Dart</b>, <b>JavaScript</b>, <b>C++</b>, <b>C#</b>, <b>Java</b> und <b>R</b>.',
     xp_title: 'Wo ich gearbeitet habe',
     xp_lead: 'Backend-Entwicklung seit 2023, daneben von 2022 bis 2025 Stellen als AI/ML Engineer.',
@@ -1483,8 +1483,8 @@ const I18N = {
     stt_sum: 'Преобразует речь из видеофайлов в арабский текст, с упором на разговорные диалекты, а не только на литературный арабский. Нейросеть обучена на записях множества дикторов с разными диалектами.',
     stt_role: 'Подготовил мультидиалектный речевой датасет, обучил нейросетевую ASR-модель на TensorFlow и Keras и построил пайплайн «видео → текст».',
     stt_f1: 'Видеофайл', stt_f2: 'Извлечение аудио', stt_f3: 'Предобработка', stt_f4: 'Нейросетевая ASR-модель', stt_f5: 'Арабский текст',
-    bank_sum: 'Цифровой кошелёк и платёжный сервис: учёт по двойной записи, переводы, оплата у мерчантов по QR и подписанные вебхуки. Через него платят Teryaq Market и такси Teryaq, а сотрудники проверяют KYC- и AML-алерты в отдельной панели.',
-    bank_role: 'Спроектировал и разработал бэкенд, леджер и платёжный API на 92 REST-эндпоинта, а также приложение на Flutter, панель сотрудников и деплой.',
+    bank_sum: 'Цифровой кошелёк и платёжный сервис: учёт по двойной записи, переводы, оплата у мерчантов по QR или касанием NFC и подписанные вебхуки. Через него платят Teryaq Market и такси Teryaq, а сотрудники проверяют KYC- и AML-алерты в отдельной панели.',
+    bank_role: 'Спроектировал и разработал бэкенд, леджер и платёжный API на 103 REST-эндпоинта, а также приложение на Flutter, панель сотрудников и деплой.',
     bank_f1: 'Flutter-приложение · панель сотрудников', bank_f3: 'Леджер двойной записи · Redis', bank_f4: 'Подписанные вебхуки', bank_f5: 'Market и такси',
     live_try: '<b>Live</b> · попробуйте',
     link_demo: 'Демо', link_code: 'Исходный код', link_open: 'Открыть приложение', link_staff: 'Панель сотрудников',
@@ -1507,7 +1507,7 @@ const I18N = {
     sk_statement: 'Я создаю <span class="kw">бэкенды и REST API, которые работают в продакшне,</span> и <span class="kw">встраиваю в них ML- и NLP-модели.</span> Мобильная разработка и DevOps помогают мне доводить продукт до конца.',
     sk_ai: 'AI и NLP', sk_support: 'Мобильная разработка и DevOps',
     tier_core: 'Основное', tier_support: 'Дополнительно',
-    sk_evidence: 'На практике: три бэкенда на Laravel с 257 REST-эндпоинтами работают как 17 Docker-контейнеров на одном Linux-сервере, с Caddy и автоматическим HTTPS для 11 сайтов.',
+    sk_evidence: 'На практике: три бэкенда на Django и Laravel с 257 REST-эндпоинтами работают как 17 Docker-контейнеров на одном Linux-сервере, с Caddy и автоматическим HTTPS для 11 сайтов.',
     sk_also: 'Языки программирования: <b>Python</b>, <b>PHP</b>, <b>SQL</b>, <b>Dart</b>, <b>JavaScript</b>, <b>C++</b>, <b>C#</b>, <b>Java</b> и <b>R</b>.',
     xp_title: 'Где я работал',
     xp_lead: 'Занимаюсь backend-разработкой с 2023 года, а также работал AI/ML-инженером с 2022 по 2025 год.',
