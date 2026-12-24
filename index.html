@@ -967,16 +967,16 @@ svg { flex: none; }
                 </div>
                 <img class="thumb-img" src="images/review-classification.jpg" alt="Product Review Classification screenshot" loading="lazy" onerror="this.remove()">
               </div>
-              <span class="thumb-metric">Rating scale <b>1 – 5</b></span>
+              <span class="thumb-metric" data-i18n="live_try"><b>Live</b> · try it</span>
             </div>
             <div>
               <div class="project-row"><h4 class="project-title" id="p-rev" data-i18n="rev_title">Product Review Classification</h4><span class="project-year">NLP · ML</span></div>
-              <p class="project-desc" data-i18n="rev_desc">Analyzes customer reviews of specific products, detects the sentiment in each one and maps it to a rating from 1 to 5.</p>
+              <p class="project-desc" data-i18n="rev_desc">Reads a customer review of a product, detects its sentiment and maps it to a rating from 1 to 5, showing the phrases that decided it. Trained on 200,000 Amazon reviews: 90% of answers land within one star.</p>
               <div class="project-row project-foot">
-                <ul class="tags"><li>Python</li><li>NLP</li><li>Text Classification</li></ul>
+                <ul class="tags"><li>Python</li><li>NLP</li><li>scikit-learn</li><li>Django</li></ul>
                 <div class="project-links">
-                  <a class="project-link" href="#" target="_blank" rel="noopener" aria-describedby="p-rev"><span data-i18n="link_demo">Live demo</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                  <a class="project-link" href="#" target="_blank" rel="noopener" aria-describedby="p-rev"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://reviews.kasemalkhalaf.org" target="_blank" rel="noopener" aria-describedby="p-rev"><span data-i18n="link_demo">Live demo</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://github.com/KasemMAlkhalaf/review-classification" target="_blank" rel="noopener" aria-describedby="p-rev"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
                 </div>
               </div>
             </div>
@@ -988,15 +988,15 @@ svg { flex: none; }
               <div class="thumb-zoom">
                 <div class="thumb-art" data-speed="0.08" data-limit="0.05" aria-hidden="true">
                   <div class="mk-win" style="left:8cqw; top:12cqw; width:84cqw; height:66cqw">
-                    <div class="mk-bar"><i></i><i></i><i></i><span class="mk-url">notebook · sales_forecast.ipynb</span></div>
+                    <div class="mk-bar"><i></i><i></i><i></i><span class="mk-url">notebook · forecast.ipynb</span></div>
                     <div class="m1-body">
                       <div class="m1-side"><b></b><span></span><span></span><span></span><span></span><span></span></div>
                       <div class="m1-main">
                         <div class="m1-head"><span class="m1-title">Forecast</span><span class="m1-live"><i></i>Model ready</span></div>
                         <div class="m1-kpis">
-                          <div><span>Rows</span><b>48,210</b><em>cleaned</em></div>
-                          <div><span>Features</span><b>36</b><em>engineered</em></div>
-                          <div><span>Model</span><b>RF</b><em>cross-validated</em></div>
+                          <div><span>Rows</span><b>3.0M</b><em>daily sales</em></div>
+                          <div><span>Series</span><b>1,782</b><em>5 clusters</em></div>
+                          <div><span>Model</span><b>GBM</b><em>16-day holdout</em></div>
                         </div>
                         <div class="m1-chart">
                           <svg viewBox="0 0 300 100" preserveAspectRatio="none">
@@ -1014,16 +1014,16 @@ svg { flex: none; }
                 </div>
                 <img class="thumb-img" src="images/predictive-analytics.jpg" alt="ML Predictive Analytics screenshot" loading="lazy" onerror="this.remove()">
               </div>
-              <span class="thumb-metric"><b>Scikit-learn</b> · Pandas</span>
+              <span class="thumb-metric" data-i18n="live_try"><b>Live</b> · try it</span>
             </div>
             <div>
               <div class="project-row"><h4 class="project-title" id="p-pred" data-i18n="pred_title">ML Predictive Analytics</h4><span class="project-year">Data · ML</span></div>
-              <p class="project-desc" data-i18n="pred_desc">Machine learning workflows covering data preprocessing, feature engineering, predictive modeling and model evaluation, with statistical analysis of data patterns and prediction quality.</p>
+              <p class="project-desc" data-i18n="pred_desc">Groups 1,782 store sales series by how they behave and forecasts 16 days ahead with gradient boosting, with about a third less error than simple baselines. An interactive dashboard shows any store and product family.</p>
               <div class="project-row project-foot">
-                <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li></ul>
+                <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>Pandas</li><li>Django</li></ul>
                 <div class="project-links">
-                  <a class="project-link" href="#" target="_blank" rel="noopener" aria-describedby="p-pred"><span data-i18n="link_demo">Live demo</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                  <a class="project-link" href="#" target="_blank" rel="noopener" aria-describedby="p-pred"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://forecast.kasemalkhalaf.org" target="_blank" rel="noopener" aria-describedby="p-pred"><span data-i18n="link_demo">Live demo</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://github.com/KasemMAlkhalaf/sales-forecasting" target="_blank" rel="noopener" aria-describedby="p-pred"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
                 </div>
               </div>
             </div>
@@ -1320,9 +1320,9 @@ const I18N = {
     link_dashboard: 'لوحة صاحب المطعم', link_pos: 'تطبيق الكاشير', link_menu: 'منيو الزبائن',
     market_desc: 'متجر متعدد البائعين بالعربية أولاً: بحث يدعم العربية، وسلة واحدة تجمع عدة متاجر، ودفع يُقسَّم إلى طلب لكل متجر، مع لوحات للبائعين والإدارة.',
     rev_title: 'تصنيف مراجعات المنتجات',
-    rev_desc: 'يحلّل مراجعات العملاء لمنتجات محددة، ويحدد المشاعر في كل مراجعة ويحوّلها إلى تقييم من 1 إلى 5.',
+    rev_desc: 'يقرأ مراجعة العميل لمنتج، ويحدد المشاعر فيها ويحوّلها إلى تقييم من 1 إلى 5، ويعرض العبارات التي حسمت النتيجة. دُرّب على 200,000 مراجعة من أمازون، و90% من إجاباته لا تبعد أكثر من نجمة واحدة عن التقييم الحقيقي.',
     pred_title: 'التحليلات التنبؤية بتعلّم الآلة',
-    pred_desc: 'مسارات عمل لتعلّم الآلة تشمل تجهيز البيانات، وهندسة الميزات، والنمذجة التنبؤية، وتقييم النماذج، مع تحليل إحصائي لأنماط البيانات وجودة التنبؤ.',
+    pred_desc: 'يجمع 1,782 سلسلة مبيعات للمتاجر حسب سلوكها، ويتنبأ بالمبيعات لـ 16 يوماً قادمة بنماذج Gradient Boosting بخطأ أقل بنحو الثلث من الطرق البسيطة. وتعرض لوحة تفاعلية أي متجر وأي فئة منتجات.',
     sk_eyebrow: 'المهارات التقنية',
     sk_statement: 'أبني <span class="kw">أنظمة Backend وواجهات REST API تعمل في بيئة الإنتاج،</span> و<span class="kw">أدمج فيها نماذج تعلّم الآلة ومعالجة اللغة.</span> أما تطوير الموبايل وDevOps فهما وسيلتي لإطلاق المنتج كاملاً.',
     sk_ai: 'الذكاء الاصطناعي ومعالجة اللغة', sk_support: 'الموبايل وDevOps',
@@ -1412,9 +1412,9 @@ const I18N = {
     link_dashboard: 'Inhaber-Dashboard', link_pos: 'Kassen-App', link_menu: 'Speisekarte',
     gym_desc: 'Ein arabisches Verwaltungssystem für Fitnessstudios mit einer Flutter-App für Mitglieder: ein QR-Code, der die Tür öffnet, die Trainingsstunden jeder Woche, Tarife und Übungskurse sowie automatische Verlängerung über Teryaq Bank. Das Studio verwaltet Mitglieder, Zahlungen, Trainer und Kurse in einem Web-Dashboard.',
     rev_title: 'Klassifikation von Produktbewertungen',
-    rev_desc: 'Analysiert Kundenbewertungen zu bestimmten Produkten, erkennt die Stimmung in jeder Bewertung und ordnet ihr eine Note von 1 bis 5 zu.',
+    rev_desc: 'Liest eine Kundenbewertung zu einem Produkt, erkennt die Stimmung und ordnet ihr eine Note von 1 bis 5 zu, mit den Formulierungen, die den Ausschlag gaben. Trainiert mit 200.000 Amazon-Bewertungen: 90 % der Antworten liegen höchstens einen Stern daneben.',
     pred_title: 'Prädiktive Analysen mit ML',
-    pred_desc: 'Machine-Learning-Workflows mit Datenaufbereitung, Feature Engineering, prädiktiver Modellierung und Modellbewertung, ergänzt um statistische Analysen von Datenmustern und Vorhersagequalität.',
+    pred_desc: 'Gruppiert 1.782 Verkaufszeitreihen von Filialen nach ihrem Verhalten und prognostiziert mit Gradient Boosting 16 Tage im Voraus, mit rund einem Drittel weniger Fehler als einfache Vergleichsverfahren. Ein interaktives Dashboard zeigt jede Filiale und Produktgruppe.',
     sk_eyebrow: 'Technische Kenntnisse',
     sk_statement: 'Ich entwickle <span class="kw">Backends und REST-APIs, die in Produktion laufen,</span> und <span class="kw">integriere ML- und NLP-Modelle.</span> Mit mobilen Apps und DevOps liefere ich das komplette Produkt.',
     tier_core: 'Fokus', tier_support: 'Ergänzend',
@@ -1500,9 +1500,9 @@ const I18N = {
     link_dashboard: 'Панель владельца', link_pos: 'Кассовое приложение', link_menu: 'Меню для гостей',
     market_desc: 'Маркетплейс с несколькими продавцами, ориентированный на арабский язык: поиск с поддержкой арабского, одна корзина для разных магазинов, разделение заказа по магазинам, кабинеты продавца и администратора.',
     rev_title: 'Классификация отзывов о товарах',
-    rev_desc: 'Анализирует отзывы покупателей о конкретных товарах, определяет тональность каждого и сопоставляет его с оценкой от 1 до 5.',
+    rev_desc: 'Читает отзыв покупателя о товаре, определяет тональность и сопоставляет его с оценкой от 1 до 5, показывая фразы, которые решили исход. Обучена на 200 000 отзывов Amazon: 90 % ответов отличаются от реальной оценки не больше чем на одну звезду.',
     pred_title: 'Предиктивная аналитика на ML',
-    pred_desc: 'ML-пайплайны: предобработка данных, генерация признаков, предиктивное моделирование и оценка моделей, а также статистический анализ закономерностей в данных и качества прогнозов.',
+    pred_desc: 'Группирует 1 782 временных ряда продаж магазинов по их поведению и прогнозирует на 16 дней вперёд градиентным бустингом, с ошибкой примерно на треть ниже простых базовых методов. Интерактивный дашборд показывает любой магазин и товарную группу.',
     sk_eyebrow: 'Технические навыки',
     sk_statement: 'Я создаю <span class="kw">бэкенды и REST API, которые работают в продакшне,</span> и <span class="kw">встраиваю в них ML- и NLP-модели.</span> Мобильная разработка и DevOps помогают мне доводить продукт до конца.',
     sk_ai: 'AI и NLP', sk_support: 'Мобильная разработка и DevOps',
