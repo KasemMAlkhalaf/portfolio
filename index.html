@@ -891,6 +891,28 @@ svg { flex: none; }
             </div>
           </article>
 
+          <!-- Teryaq Drive -->
+          <article class="project">
+            <div class="thumb" dir="ltr" data-host style="--tint: linear-gradient(145deg, #3f1a20 0%, #170b0d 100%)">
+              <div class="thumb-zoom">
+                <div class="thumb-art ty-art" aria-hidden="true"><span class="ty-word">ترياق درايف</span><span class="ty-sub">car sharing · by the minute</span></div>
+                <img class="thumb-img" src="images/teryaq-drive.jpg" alt="Teryaq Drive app screenshots: car on the map, live trip and receipt" loading="lazy" onerror="this.remove()">
+              </div>
+              <span class="thumb-metric" data-i18n="live_try"><b>Live</b> · try it</span>
+            </div>
+            <div>
+              <div class="project-row"><h4 class="project-title" id="p-drive">Teryaq Drive</h4><span class="project-year" data-i18n="sub_drive">Car sharing</span></div>
+              <p class="project-desc" data-i18n="drive_desc">Car sharing by the minute for Damascus. Free cars appear on the map with their fuel or battery level and price, a reservation holds a car for 15 minutes for free, and the driver photographs the car before and after the trip. Driving and waiting are billed per minute while the phone's GPS moves the car, and the trip is paid from a Teryaq Bank wallet.</p>
+              <div class="project-row project-foot">
+                <ul class="tags"><li>Django</li><li>REST API</li><li>Flutter</li><li>Docker</li></ul>
+                <div class="project-links">
+                  <a class="project-link" href="https://drive.kasemalkhalaf.org" target="_blank" rel="noopener" aria-describedby="p-drive"><span data-i18n="link_open">Open app</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="project-link" href="https://github.com/KasemMAlkhalaf/teryaq-drive" target="_blank" rel="noopener" aria-describedby="p-drive"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
           <!-- Kasho -->
           <article class="project">
             <div class="thumb" dir="ltr" data-host style="--tint: linear-gradient(145deg, #3d2620 0%, #170f0c 100%)">
@@ -1312,7 +1334,8 @@ const I18N = {
     more_title: 'مشاريع أخرى', btn_github: 'عرض الكل على GitHub',
     maps_desc: 'تطبيق خرائط وتاكسي ونقل عام: يطلب الركاب الرحلات ويتابعون طريق السيارة إليهم ويراسلون السائق داخل التطبيق، ويحصل السائق على اتجاهات القيادة فيه، وتتحرك الحافلات مباشرة على الخريطة. تعرض لوحة إدارة عربية الرحلات والسائقين المتصلين وخريطة حيّة.',
     sub_market: 'متجر إلكتروني',
-    sub_jobs: 'منصة توظيف', link_company_dash: 'لوحة الشركات',
+    drive_desc: 'استئجار سيارات بالدقيقة في دمشق. تظهر السيارات المتاحة على الخريطة مع مستوى الوقود أو البطارية والسعر، ويحجز المستخدم السيارة 15 دقيقة مجاناً، ويصوّرها قبل الرحلة وبعدها. تُحسب القيادة والانتظار بالدقيقة بينما يحرّك GPS الهاتف السيارة على الخريطة، وتُدفع الرحلة من محفظة ترياق بنك.',
+    sub_drive: 'مشاركة سيارات', sub_jobs: 'منصة توظيف', link_company_dash: 'لوحة الشركات',
     jobs_desc: 'وظائف وحرفيون وعمل حر في تطبيق عربي واحد. تنشر الشركات الوظائف وتتابع المتقدمين من المراجعة حتى التوظيف، ويجد الناس سبّاكاً أو كهربائياً قريباً على الخريطة، ويدفع أصحاب المشاريع كل مرحلة إلى حساب ضمان عبر ترياق بنك. للشركات ولفريق المنصة لوحتا تحكم على الويب.',
     sub_kasho: 'نقاط بيع للمطاعم', sub_gym: 'إدارة النوادي',
     kasho_desc: 'نظام نقاط بيع للمطاعم في سوريا باشتراك شهري: تطبيق كاشير بـFlutter مع مخطط الصالة وتذاكر المطبخ، ومخزون يُخصم حسب الوصفات، ورواتب، ولوحة لصاحب المطعم. يطلب الزبائن من رمز QR على الطاولة أو من رابط، ويدفعون عبر ترياق بنك.',
@@ -1405,7 +1428,8 @@ const I18N = {
     maps_desc: 'Eine App für Karten, Taxi und Nahverkehr: Fahrgäste bestellen Fahrten, sehen die Route des Autos zu sich und schreiben dem Fahrer im Chat, Fahrer navigieren in der App, und Busse bewegen sich live auf der Karte. Ein arabischer Admin-Bereich zeigt Fahrten, aktive Fahrer und eine Live-Karte.',
     sub_market: 'Marktplatz',
     market_desc: 'Ein Marktplatz mit vielen Händlern, zuerst für Arabisch gebaut: Suche, die Arabisch versteht, ein Warenkorb für mehrere Shops, eine eigene Bestellung pro Shop beim Checkout sowie Dashboards für Händler und Admins.',
-    sub_jobs: 'Jobplattform', link_company_dash: 'Firmen-Dashboard',
+    drive_desc: 'Carsharing im Minutentakt für Damaskus. Freie Autos erscheinen mit Tank- oder Akkustand und Preis auf der Karte, eine Reservierung hält das Auto 15 Minuten kostenlos, und der Fahrer fotografiert es vor und nach der Fahrt. Fahren und Warten werden pro Minute abgerechnet, während das GPS des Handys das Auto bewegt, und die Fahrt wird aus dem Teryaq-Bank-Wallet bezahlt.',
+    sub_drive: 'Carsharing', sub_jobs: 'Jobplattform', link_company_dash: 'Firmen-Dashboard',
     jobs_desc: 'Stellen, Handwerker und Freelance-Aufträge in einer arabischen App. Firmen schreiben Stellen aus und begleiten Bewerber von der Prüfung bis zur Einstellung, Nutzer finden Klempner oder Elektriker in der Nähe auf der Karte, und Auftraggeber zahlen jeden Meilenstein über Teryaq Bank auf ein Treuhandkonto. Firmen und Plattform-Team haben je ein Web-Dashboard.',
     sub_kasho: 'Kassensystem', sub_gym: 'Fitnessstudio-Verwaltung',
     kasho_desc: 'Ein Kassensystem für Restaurants in Syrien zur Monatsmiete: eine Flutter-Kassen-App mit Tischplan und Küchenbons, ein Lager, das nach Rezept abgebucht wird, Lohnabrechnung und ein Dashboard für Inhaber. Gäste bestellen per QR-Code am Tisch oder über einen Link und zahlen mit Teryaq Bank.',
@@ -1492,7 +1516,8 @@ const I18N = {
     more_title: 'Другие проекты', btn_github: 'Все проекты на GitHub',
     maps_desc: 'Приложение для карт, такси и общественного транспорта: пассажиры заказывают поездки, видят маршрут машины к себе и переписываются с водителем в чате, водители строят маршрут прямо в приложении, автобусы движутся по карте в реальном времени. Админ-панель на арабском показывает поездки, водителей онлайн и живую карту.',
     sub_market: 'Маркетплейс',
-    sub_jobs: 'Платформа вакансий', link_company_dash: 'Панель компании',
+    drive_desc: 'Поминутный каршеринг для Дамаска. Свободные машины видны на карте с уровнем топлива или заряда и ценой, бронь держит машину 15 минут бесплатно, а водитель фотографирует её до и после поездки. Езда и ожидание оплачиваются поминутно, пока GPS телефона двигает машину по карте, а поездка оплачивается из кошелька Teryaq Bank.',
+    sub_drive: 'Каршеринг', sub_jobs: 'Платформа вакансий', link_company_dash: 'Панель компании',
     jobs_desc: 'Вакансии, мастера и фриланс в одном арабском приложении. Компании публикуют вакансии и ведут кандидатов от рассмотрения до найма, пользователи находят сантехника или электрика рядом на карте, а заказчики оплачивают каждый этап фриланса на эскроу через Teryaq Bank. У компаний и команды платформы есть веб-панели.',
     sub_kasho: 'POS для ресторанов', sub_gym: 'Управление спортзалом',
     kasho_desc: 'POS-система для ресторанов Сирии по подписке: кассовое приложение на Flutter со схемой зала и кухонными чеками, склад со списанием по рецептам, зарплаты и панель владельца. Гости заказывают по QR-коду на столе или по ссылке и платят через Teryaq Bank.',
