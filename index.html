@@ -723,40 +723,40 @@ svg { flex: none; }
                 <div class="thumb-art" data-speed="0.08" data-limit="0.05" aria-hidden="true">
                   <div class="mk-win m3" style="left:6cqw; top:11cqw; width:60cqw; height:52cqw">
                     <div class="mk-bar"><i></i><i></i><i></i><span class="m3-tab">search.py</span></div>
-                    <div class="m3-code"><div><b>1</b><span class="k">from</span> rag <span class="k">import</span> DocIndex</div><div><b>2</b></div><div><b>3</b>index = DocIndex(<span class="s">"manuals/"</span>)</div><div><b>4</b></div><div><b>5</b>answer = index.<span class="f">ask</span>(</div><div><b>6</b>  <span class="s">"How do I reset it?"</span>,</div><div><b>7</b>  top_k=<span class="s">4</span>,</div><div><b>8</b>)</div><div><b>9</b><span class="f">print</span>(answer.sources)</div></div>
+                    <div class="m3-code"><div><b>1</b><span class="k">from</span> rag.search <span class="k">import</span> Index</div><div><b>2</b><span class="k">from</span> rag.answer <span class="k">import</span> ask</div><div><b>3</b></div><div><b>4</b>index = Index.<span class="f">load</span>(<span class="s">"index/"</span>)</div><div><b>5</b>q = <span class="s">"How do sessions expire?"</span></div><div><b>6</b>hits = index.<span class="f">search</span>(q, k=<span class="s">6</span>)</div><div><b>7</b></div><div><b>8</b>answer = <span class="f">ask</span>(q, hits)</div><div><b>9</b><span class="f">print</span>(answer.segments)</div></div>
                   </div>
                   <div class="mk-win m3-res" style="left:46cqw; top:35cqw; width:46cqw; height:34cqw">
-                    <div class="m3-res-head"><span class="m3-method">POST</span><span class="m3-path">/v1/search</span><span class="m3-ok">200 OK</span></div>
-                    <div class="m3-json"><div>{</div><div>  <span class="p">"answer"</span>: <span class="s">"Hold power…"</span>,</div><div>  <span class="p">"sources"</span>: <span class="n">4</span>,</div><div>  <span class="p">"score"</span>: <span class="n">0.91</span></div><div>}</div></div>
+                    <div class="m3-res-head"><span class="m3-method">POST</span><span class="m3-path">/api/ask</span><span class="m3-ok">200 OK</span></div>
+                    <div class="m3-json"><div>{</div><div>  <span class="p">"answer"</span>: <span class="s">"Set SESSION_…"</span>,</div><div>  <span class="p">"sources"</span>: <span class="n">6</span>,</div><div>  <span class="p">"cited"</span>: <span class="n">[1, 3]</span></div><div>}</div></div>
                     <div class="m3-bars"><i style="--h:80%"></i><i style="--h:72%"></i><i style="--h:66%"></i><i style="--h:58%"></i><i style="--h:44%"></i><i style="--h:40%"></i><i style="--h:34%"></i><i style="--h:30%"></i><i style="--h:26%"></i><i style="--h:22%"></i><i style="--h:20%"></i><i style="--h:18%"></i><i style="--h:16%"></i><i style="--h:90%"></i></div>
                   </div>
                 </div>
                 <img class="thumb-img" src="images/document-search-rag.jpg" alt="Document Intelligence and RAG screenshot" loading="lazy" onerror="this.remove()">
               </div>
-              <span class="thumb-metric"><b>RAG</b> · vector search</span>
+              <span class="thumb-metric" data-i18n="live_try"><b>Live</b> · try it</span>
             </div>
           </div>
           <div class="case-body">
             <p class="case-num"><b>02</b><i></i>LLMs · RAG</p>
             <h3 class="case-title" id="p-rag" data-i18n="rag_title">Document Intelligence &amp; RAG</h3>
-            <p class="case-sum" data-i18n="rag_sum">Answers questions about technical documents with retrieval-augmented generation: semantic search finds the relevant passages, and an LLM writes an answer that cites its sources. Everything is served through a search API.</p>
+            <p class="case-sum" data-i18n="rag_sum">Ask the Django documentation, or your own PDF, a question in English or Arabic. Hybrid search finds the passages that answer it, and Claude writes a short answer in which every sentence links to its source. On 40 test questions, the right page is in the top 6 results 95% of the time.</p>
             <dl class="case-facts">
-              <div><dt data-i18n="lbl_role">My role</dt><dd data-i18n="rag_role">Designed and built the whole pipeline with LangChain and LlamaIndex: document processing, indexing and the search API.</dd></div>
+              <div><dt data-i18n="lbl_role">My role</dt><dd data-i18n="rag_role">Built the whole pipeline myself: chunking by section, hybrid search (BM25 + multilingual embeddings), cited answers with the Claude API, and an evaluation in English and Arabic.</dd></div>
               <div><dt data-i18n="lbl_arch">Architecture</dt><dd>
                 <ol class="flow">
                   <li><span data-i18n="rag_f1">Documents</span></li>
                   <li><span data-i18n="rag_f2">Parsing &amp; chunking</span></li>
                   <li><span data-i18n="rag_f3">Embeddings</span></li>
-                  <li><span data-i18n="rag_f4">Vector index</span></li>
-                  <li><span data-i18n="rag_f5">Top-k retrieval</span></li>
-                  <li><span data-i18n="rag_f6">LLM answer + sources</span></li>
+                  <li><span data-i18n="rag_f4">BM25 + vector index</span></li>
+                  <li><span data-i18n="rag_f5">Rank fusion, top 6</span></li>
+                  <li><span data-i18n="rag_f6">Claude answer + citations</span></li>
                 </ol>
               </dd></div>
-              <div><dt data-i18n="lbl_stack">Stack</dt><dd><ul class="tags"><li>Python</li><li>LangChain</li><li>LlamaIndex</li><li>Embeddings</li><li>Vector Search</li><li>REST API</li></ul></dd></div>
+              <div><dt data-i18n="lbl_stack">Stack</dt><dd><ul class="tags"><li>Python</li><li>Claude API</li><li>Embeddings</li><li>BM25</li><li>Django</li><li>onnxruntime</li></ul></dd></div>
             </dl>
             <div class="project-links">
-              <a class="project-link" href="#" target="_blank" rel="noopener" aria-describedby="p-rag"><span data-i18n="link_demo">Live demo</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-              <a class="project-link" href="#" target="_blank" rel="noopener" aria-describedby="p-rag"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="project-link" href="https://rag.kasemalkhalaf.org" target="_blank" rel="noopener" aria-describedby="p-rag"><span data-i18n="link_demo">Live demo</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="project-link" href="https://github.com/KasemMAlkhalaf/document-rag" target="_blank" rel="noopener" aria-describedby="p-rag"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </div>
         </article>
@@ -785,29 +785,29 @@ svg { flex: none; }
                 </div>
                 <img class="thumb-img" src="images/arabic-speech-to-text.jpg" alt="Arabic Dialect Speech-to-Text screenshot" loading="lazy" onerror="this.remove()">
               </div>
-              <span class="thumb-metric">Speech <b>→ Text</b></span>
+              <span class="thumb-metric" data-i18n="live_try"><b>Live</b> · try it</span>
             </div>
           </div>
           <div class="case-body">
             <p class="case-num"><b>03</b><i></i>Speech · NLP</p>
             <h3 class="case-title" id="p-stt" data-i18n="stt_title">Arabic Dialect Speech-to-Text</h3>
-            <p class="case-sum" data-i18n="stt_sum">Turns speech in video files into Arabic text, with a focus on spoken dialects rather than only Modern Standard Arabic. The neural network was trained on recordings from many speakers and dialects.</p>
+            <p class="case-sum" data-i18n="stt_sum">Upload a video or record your voice: spoken Arabic, Syrian and other dialects included, becomes text with timestamps and subtitles. It runs on the server&#8217;s CPU, about four times faster than real time, and gets 86% of the letters of Syrian speech right.</p>
             <dl class="case-facts">
-              <div><dt data-i18n="lbl_role">My role</dt><dd data-i18n="stt_role">Prepared the multi-dialect speech data, trained the neural ASR model with TensorFlow and Keras, and built the video-to-text pipeline.</dd></div>
+              <div><dt data-i18n="lbl_role">My role</dt><dd data-i18n="stt_role">Compared four Whisper models on 200 held-out dialect clips, converted the best one to CTranslate2 int8 for the CPU, and built the web app with its job queue, recording and subtitle export.</dd></div>
               <div><dt data-i18n="lbl_arch">Architecture</dt><dd>
                 <ol class="flow">
                   <li><span data-i18n="stt_f1">Video file</span></li>
                   <li><span data-i18n="stt_f2">Audio extraction</span></li>
-                  <li><span data-i18n="stt_f3">Preprocessing</span></li>
-                  <li><span data-i18n="stt_f4">Neural ASR model</span></li>
-                  <li><span data-i18n="stt_f5">Arabic transcript</span></li>
+                  <li><span data-i18n="stt_f3">Silence removal (VAD)</span></li>
+                  <li><span data-i18n="stt_f4">Whisper, fine-tuned on 13 dialects</span></li>
+                  <li><span data-i18n="stt_f5">Text + SRT subtitles</span></li>
                 </ol>
               </dd></div>
-              <div><dt data-i18n="lbl_stack">Stack</dt><dd><ul class="tags"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>Speech Recognition</li><li>NLP</li></ul></dd></div>
+              <div><dt data-i18n="lbl_stack">Stack</dt><dd><ul class="tags"><li>Python</li><li>Whisper</li><li>CTranslate2</li><li>Speech Recognition</li><li>Django</li></ul></dd></div>
             </dl>
             <div class="project-links">
-              <a class="project-link" href="#" target="_blank" rel="noopener" aria-describedby="p-stt"><span data-i18n="link_demo">Live demo</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-              <a class="project-link" href="#" target="_blank" rel="noopener" aria-describedby="p-stt"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="project-link" href="https://speech.kasemalkhalaf.org" target="_blank" rel="noopener" aria-describedby="p-stt"><span data-i18n="link_demo">Live demo</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="project-link" href="https://github.com/KasemMAlkhalaf/arabic-speech-to-text" target="_blank" rel="noopener" aria-describedby="p-stt"><span data-i18n="link_code">Source code</span><svg class="flip" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </div>
         </article>
@@ -1296,13 +1296,13 @@ const I18N = {
     feat_lead: 'ثلاثة مشاريع توضّح طريقة عملي: واجهات REST API تعمل في بيئة الإنتاج، ونماذج بيانات، ونشر على الخوادم، بما فيها خدمات ذكاء اصطناعي خلف API. مع البنية التقنية ودوري في كل مشروع.',
     lbl_role: 'دوري', lbl_arch: 'البنية التقنية', lbl_stack: 'التقنيات',
     rag_title: 'ذكاء المستندات والبحث الدلالي (RAG)',
-    rag_sum: 'يجيب عن الأسئلة حول المستندات التقنية بتقنية التوليد المعزّز بالاسترجاع: يعثر البحث الدلالي على المقاطع ذات الصلة، ثم يكتب نموذج لغوي كبير إجابة تذكر مصادرها. ويُقدَّم كل ذلك عبر واجهة API للبحث.',
-    rag_role: 'صمّمت خط المعالجة كاملاً وبنيته باستخدام LangChain وLlamaIndex: معالجة المستندات، والفهرسة، وواجهة API للبحث.',
-    rag_f1: 'المستندات', rag_f2: 'التحليل والتقطيع', rag_f3: 'التضمينات (Embeddings)', rag_f4: 'فهرس متجهي', rag_f5: 'استرجاع أفضل k', rag_f6: 'إجابة LLM مع المصادر',
+    rag_sum: 'اسأل توثيق جانغو أو ملف PDF خاصاً بك، بالعربية أو الإنجليزية. يعثر البحث الهجين على المقاطع التي تجيب عن السؤال، ثم يكتب Claude إجابة قصيرة تربط كل جملة فيها بمصدرها. في 40 سؤال اختبار، تظهر الصفحة الصحيحة ضمن أول 6 نتائج في 95% من الحالات.',
+    rag_role: 'بنيت خط المعالجة كاملاً بنفسي: التقطيع حسب الأقسام، والبحث الهجين (BM25 مع تضمينات متعددة اللغات)، والإجابات الموثّقة بالمصادر عبر Claude API، وتقييماً بالعربية والإنجليزية.',
+    rag_f1: 'المستندات', rag_f2: 'التحليل والتقطيع', rag_f3: 'التضمينات (Embeddings)', rag_f4: 'BM25 وفهرس متجهي', rag_f5: 'دمج الترتيب، أفضل 6', rag_f6: 'إجابة Claude مع الاستشهادات',
     stt_title: 'تحويل الكلام إلى نص للهجات العربية',
-    stt_sum: 'يحوّل الكلام في ملفات الفيديو إلى نص عربي، مع التركيز على اللهجات المحكية وليس الفصحى فقط. دُرّبت الشبكة العصبية على تسجيلات لمتحدثين كثيرين من لهجات مختلفة.',
-    stt_role: 'جهّزت بيانات الكلام متعددة اللهجات، ودرّبت نموذج ASR العصبي باستخدام TensorFlow وKeras، وبنيت خط التحويل من الفيديو إلى النص.',
-    stt_f1: 'ملف فيديو', stt_f2: 'استخراج الصوت', stt_f3: 'المعالجة المسبقة', stt_f4: 'نموذج ASR عصبي', stt_f5: 'نص عربي',
+    stt_sum: 'ارفع فيديو أو سجّل صوتك: يتحوّل الكلام العربي المحكي، السوري وغيره من اللهجات، إلى نص مع التوقيت وملف ترجمة. يعمل على معالج الخادم أسرع من الزمن الحقيقي بأربع مرات تقريباً، ويكتب 86% من أحرف الكلام السوري بشكل صحيح.',
+    stt_role: 'قارنت أربعة نماذج Whisper على 200 مقطع محكي لم تتدرّب عليها، وحوّلت أفضلها إلى CTranslate2 بدقة int8 ليعمل على المعالج، وبنيت تطبيق الويب مع طابور المهام والتسجيل وتصدير الترجمة.',
+    stt_f1: 'ملف فيديو', stt_f2: 'استخراج الصوت', stt_f3: 'حذف الصمت (VAD)', stt_f4: 'Whisper مدرَّب على 13 لهجة', stt_f5: 'نص وترجمة SRT',
     bank_sum: 'محفظة رقمية وخدمة مدفوعات بدفتر قيود مزدوج، وتحويلات، ومدفوعات للتجار عبر رمز QR أو لمسة NFC، وWebhooks موقّعة. يدفع ترياق ماركت وتطبيق تاكسي ترياق من خلالها، ويراجع الموظفون تنبيهات KYC وAML من لوحة تحكم.',
     bank_role: 'صمّمت وبنيت الـBackend ودفتر القيود وواجهة API للمدفوعات تضم 103 نقطة REST، إضافة إلى تطبيق Flutter ولوحة الموظفين والنشر على الخادم.',
     bank_f1: 'تطبيق Flutter · لوحة الموظفين', bank_f3: 'دفتر قيود مزدوج · Redis', bank_f4: 'Webhooks موقّعة', bank_f5: 'الماركت والتاكسي',
@@ -1388,13 +1388,13 @@ const I18N = {
     feat_lead: 'Drei Projekte, die zeigen, wie ich arbeite: REST-APIs in Produktion, Datenmodelle und Deployment, auch mit KI-Diensten hinter einer API. Zu jedem Projekt beschreibe ich die Architektur und meine Rolle.',
     lbl_role: 'Meine Rolle', lbl_arch: 'Architektur', lbl_stack: 'Technologien',
     rag_title: 'Dokumentenanalyse und RAG',
-    rag_sum: 'Beantwortet Fragen zu technischen Dokumenten mit Retrieval-Augmented Generation: Die semantische Suche findet die passenden Textstellen, und ein LLM formuliert daraus eine Antwort mit Quellenangaben. Alles ist über eine Such-API verfügbar.',
-    rag_role: 'Die gesamte Pipeline mit LangChain und LlamaIndex entworfen und umgesetzt: Dokumentenverarbeitung, Indexierung und Such-API.',
-    rag_f1: 'Dokumente', rag_f2: 'Parsing und Chunking', rag_f3: 'Embeddings', rag_f4: 'Vektorindex', rag_f5: 'Top-k-Suche', rag_f6: 'LLM-Antwort mit Quellen',
+    rag_sum: 'Stellen Sie der Django-Dokumentation oder Ihrem eigenen PDF eine Frage, auf Englisch oder Arabisch. Eine hybride Suche findet die passenden Textstellen, und Claude schreibt eine kurze Antwort, in der jeder Satz auf seine Quelle verweist. Bei 40 Testfragen steht die richtige Seite in 95 % der Fälle unter den ersten 6 Treffern.',
+    rag_role: 'Die gesamte Pipeline selbst gebaut: Chunking nach Abschnitten, hybride Suche (BM25 und mehrsprachige Embeddings), belegte Antworten mit der Claude API und eine Evaluation auf Englisch und Arabisch.',
+    rag_f1: 'Dokumente', rag_f2: 'Parsing und Chunking', rag_f3: 'Embeddings', rag_f4: 'BM25 + Vektorindex', rag_f5: 'Rangfusion, Top 6', rag_f6: 'Claude-Antwort mit Zitaten',
     stt_title: 'Spracherkennung für arabische Dialekte',
-    stt_sum: 'Wandelt gesprochene Sprache aus Videodateien in arabischen Text um, mit Schwerpunkt auf gesprochenen Dialekten statt nur auf Hocharabisch. Das neuronale Netz wurde mit Aufnahmen vieler Sprecher aus verschiedenen Dialekten trainiert.',
-    stt_role: 'Sprachdaten aus mehreren Dialekten aufbereitet, das neuronale ASR-Modell mit TensorFlow und Keras trainiert und die Pipeline vom Video zum Text gebaut.',
-    stt_f1: 'Videodatei', stt_f2: 'Audio-Extraktion', stt_f3: 'Vorverarbeitung', stt_f4: 'Neuronales ASR-Modell', stt_f5: 'Arabischer Text',
+    stt_sum: 'Video hochladen oder Stimme aufnehmen: Gesprochenes Arabisch, auch Syrisch und andere Dialekte, wird zu Text mit Zeitstempeln und Untertiteln. Läuft auf der CPU des Servers etwa viermal schneller als Echtzeit und erkennt 86 % der Buchstaben syrischer Sprache richtig.',
+    stt_role: 'Vier Whisper-Modelle an 200 ungesehenen Dialekt-Clips verglichen, das beste für die CPU nach CTranslate2 int8 konvertiert und die Web-App mit Job-Warteschlange, Aufnahme und Untertitel-Export gebaut.',
+    stt_f1: 'Videodatei', stt_f2: 'Audio-Extraktion', stt_f3: 'Stille entfernen (VAD)', stt_f4: 'Whisper, auf 13 Dialekte trainiert', stt_f5: 'Text + SRT-Untertitel',
     bank_sum: 'Eine digitale Geldbörse und ein Zahlungsdienst mit doppelter Buchführung, Überweisungen, Händlerzahlungen per QR-Code oder NFC-Antippen und signierten Webhooks. Teryaq Market und die Teryaq-Taxi-App rechnen darüber ab, und Mitarbeiter prüfen KYC- und AML-Warnungen in einem Dashboard.',
     bank_role: 'Backend, Buchungssystem und eine Zahlungs-API mit 103 REST-Endpunkten entworfen und entwickelt, dazu die Flutter-App, das Mitarbeiter-Dashboard und das Deployment.',
     bank_f1: 'Flutter-App · Mitarbeiter-Dashboard', bank_f3: 'Doppelte Buchführung · Redis', bank_f4: 'Signierte Webhooks', bank_f5: 'Market und Taxi',
@@ -1476,13 +1476,13 @@ const I18N = {
     feat_lead: 'Три проекта, которые показывают, как я работаю: REST API в продакшне, модели данных и деплой, включая AI-сервисы за API. Для каждого — архитектура и моя роль.',
     lbl_role: 'Моя роль', lbl_arch: 'Архитектура', lbl_stack: 'Стек',
     rag_title: 'Анализ документов и RAG',
-    rag_sum: 'Отвечает на вопросы по технической документации с помощью RAG: семантический поиск находит нужные фрагменты, а LLM формирует ответ со ссылками на источники. Всё доступно через поисковый API.',
-    rag_role: 'Спроектировал и реализовал весь пайплайн на LangChain и LlamaIndex: обработку документов, индексацию и поисковый API.',
-    rag_f1: 'Документы', rag_f2: 'Парсинг и чанкинг', rag_f3: 'Эмбеддинги', rag_f4: 'Векторный индекс', rag_f5: 'Top-k поиск', rag_f6: 'Ответ LLM с источниками',
+    rag_sum: 'Задайте вопрос документации Django или своему PDF, на английском или арабском. Гибридный поиск находит нужные фрагменты, а Claude пишет короткий ответ, в котором каждое предложение ссылается на источник. На 40 тестовых вопросах нужная страница попадает в первые 6 результатов в 95 % случаев.',
+    rag_role: 'Сам построил весь пайплайн: разбиение по разделам, гибридный поиск (BM25 и многоязычные эмбеддинги), ответы с цитатами через Claude API и оценку на английском и арабском.',
+    rag_f1: 'Документы', rag_f2: 'Парсинг и чанкинг', rag_f3: 'Эмбеддинги', rag_f4: 'BM25 + векторный индекс', rag_f5: 'Слияние рангов, топ-6', rag_f6: 'Ответ Claude с цитатами',
     stt_title: 'Распознавание речи на арабских диалектах',
-    stt_sum: 'Преобразует речь из видеофайлов в арабский текст, с упором на разговорные диалекты, а не только на литературный арабский. Нейросеть обучена на записях множества дикторов с разными диалектами.',
-    stt_role: 'Подготовил мультидиалектный речевой датасет, обучил нейросетевую ASR-модель на TensorFlow и Keras и построил пайплайн «видео → текст».',
-    stt_f1: 'Видеофайл', stt_f2: 'Извлечение аудио', stt_f3: 'Предобработка', stt_f4: 'Нейросетевая ASR-модель', stt_f5: 'Арабский текст',
+    stt_sum: 'Загрузите видео или запишите голос: разговорный арабский, включая сирийский и другие диалекты, превращается в текст с таймкодами и субтитрами. Работает на CPU сервера примерно в четыре раза быстрее реального времени и верно распознаёт 86 % букв сирийской речи.',
+    stt_role: 'Сравнил четыре модели Whisper на 200 незнакомых им диалектных клипах, сконвертировал лучшую в CTranslate2 int8 для CPU и построил веб-приложение с очередью задач, записью и экспортом субтитров.',
+    stt_f1: 'Видеофайл', stt_f2: 'Извлечение аудио', stt_f3: 'Удаление тишины (VAD)', stt_f4: 'Whisper, дообученный на 13 диалектах', stt_f5: 'Текст + субтитры SRT',
     bank_sum: 'Цифровой кошелёк и платёжный сервис: учёт по двойной записи, переводы, оплата у мерчантов по QR или касанием NFC и подписанные вебхуки. Через него платят Teryaq Market и такси Teryaq, а сотрудники проверяют KYC- и AML-алерты в отдельной панели.',
     bank_role: 'Спроектировал и разработал бэкенд, леджер и платёжный API на 103 REST-эндпоинта, а также приложение на Flutter, панель сотрудников и деплой.',
     bank_f1: 'Flutter-приложение · панель сотрудников', bank_f3: 'Леджер двойной записи · Redis', bank_f4: 'Подписанные вебхуки', bank_f5: 'Market и такси',
